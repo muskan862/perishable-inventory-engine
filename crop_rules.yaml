@@ -1,0 +1,25 @@
+default_rules:
+  optimal_temp_c: 4.0
+  temp_penalty_per_c_per_day: 0.15
+  safety_stock_days: 2.0
+  default_daily_demand: 25.0
+
+crops:
+  tomato:
+    base_shelf_life_days: 7.0
+    optimal_temp_c: 10.0
+    temp_penalty_per_c_per_day: 0.20
+    safety_stock_days: 2.0
+    daily_demand: 40.0
+  milk:
+    base_shelf_life_days: 5.0
+    optimal_temp_c: 4.0
+    temp_penalty_per_c_per_day: 0.35
+    safety_stock_days: 1.5
+    daily_demand: 60.0
+  banana:
+    base_shelf_life_days: 6.0
+    optimal_temp_c: 13.5
+    temp_penalty_per_c_per_day: 0.18
+    safety_stock_days: 2.0
+    daily_demand: 35.0
