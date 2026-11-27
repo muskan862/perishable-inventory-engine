@@ -7,10 +7,6 @@ on:
   pull_request:
     branches: ["main"]
 
-permissions:
-  contents: read
-  packages: write
-
 env:
   IMAGE_NAME: ghcr.io/muskan862/perishable-inventory-engine
 
@@ -42,6 +38,9 @@ jobs:
     needs: lint-and-test
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
